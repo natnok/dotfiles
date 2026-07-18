@@ -1,0 +1,227 @@
+{
+    // --- Темы и визуальные переопределения ---
+
+    "git_panel": {
+        "dock": "left",
+    },
+    "preferred_line_length": 80,
+    "base_keymap": "VSCode",
+    "diff_view_style": "unified",
+    "agent": {
+        "default_model": {
+            "provider": "anthropic",
+            "model": "claude-sonnet-4-6",
+            "enable_thinking": false,
+        }
+    },
+    
+    "language_models": {
+        "anthropic": {
+          "api_url": "https://api.tkbk.io/claude",
+          "available_models": [
+            {
+              "name": "claude-sonnet-4-6",
+              "display_name": "Claude Sonnet 4.6",
+              "max_tokens": 200000
+            },
+            {
+              "name": "claude-opus-4-7",
+              "display_name": "Claude Opus 4.7",
+              "max_tokens": 200000
+            },
+            {
+              "name": "claude-haiku-4-5",
+              "display_name": "Claude Haiku 4.5",
+              "max_tokens": 200000
+            }
+          ]
+        }
+      },
+
+    "completions": {
+        "words": "enabled",
+    },
+
+    "snippet_sort_order": "inline",
+    "ssh_connections": [
+        {
+            "host": "vps_fastapi",
+            "args": [],
+            "projects": [
+                {
+                    "paths": ["/home/konleb/code/lms"],
+                },
+            ],
+        },
+    ],
+    "auto_update_extensions": {
+        "toml": false,
+    },
+    "cli_default_open_behavior": "existing_window",
+    "icon_theme": "Zed (Default)", // Использовать стандартные иконки Zed
+    "theme": "Dracula Light (Alucard)", // Основная тема оформления
+    "theme_overrides": {
+        "Aura Dark": {
+            // Тонкая настройка конкретной темы Aura Dark
+            "editor.document_highlight.read_background": "#00000000", // Прозрачный фон при чтении подсвеченного текста
+            "editor.document_highlight.write_background": "#00000000", // Прозрачный фон при записи подсвеченного текста
+            "border.variant": "#15141C", // Цвет границ (вариант)
+            "border": "#15141C", // Общий цвет границ интерфейса
+            "title_bar.background": "#15141C", // Цвет фона верхней панели
+            "panel.background": "#15141C", // Цвет фона боковых панелей
+            "panel.focused_border": "#4E466E", // Цвет границы активной панели
+            "players": [
+                {
+                    "cursor": "#BD9DFF", // Цвет курсора в режиме совместной работы
+                },
+            ],
+            "syntax": {
+                "comment": {
+                    "font_style": "italic", // Курсив для обычных комментариев
+                },
+                "comment.doc": {
+                    "font_style": "italic", // Курсив для документационных комментариев
+                },
+            },
+        },
+    },
+
+    // --- Верхняя панель (Title Bar) ---
+    "title_bar": {
+        "show_onboarding_banner": false, // Скрыть баннер приветствия
+        "show_project_items": true, // Скрыть элементы проекта (имя файла/путь) в заголовке
+        "show_branch_name": false, // Скрыть название Git-ветки сверху
+        "show_user_menu": true, // Скрыть меню пользователя (аватар)
+    },
+
+    // --- Панель вкладок (Tabs) ---
+    "tab_bar": {
+        "show": true, // ПОЛНОСТЬЮ скрыть панель вкладок (максимальный минимализм)
+    },
+
+    // --- Инструменты (Toolbar) ---
+    "toolbar": {
+        "quick_actions": false, // Скрыть кнопки быстрых действий (лампочки, запуск)
+    },
+
+    // --- Статус-бар (Status Bar) ---
+    "status_bar": {
+        "experimental.show": true, // Скрыть нижнюю панель состояния
+    },
+
+    // --- Панель проекта (Проводник) ---
+    "project_panel": {
+        "dock": "right", // Панель файлов находится СПРАВА
+        "default_width": 400, // Ширина панели по умолчанию
+        "hide_root": false, // Скрыть название корневой папки проекта
+        "auto_fold_dirs": false, // Не сворачивать пустые вложенные папки автоматически
+        "starts_open": false, // Панель закрыта при запуске проекта
+        "git_status": false, // Не показывать индикаторы состояния Git в проводнике
+        "sticky_scroll": false, // Отключить прилипание заголовков при прокрутке в панели
+        "scrollbar": {
+            "show": "never", // Никогда не показывать полосу прокрутки в проводнике
+        },
+        "indent_guides": {
+            "show": "never", // Скрыть линии отступов в дереве файлов
+        },
+    },
+
+    // --- Панель структуры (Outline) ---
+    "outline_panel": {
+        "default_width": 300, // Ширина панели структуры кода
+        "indent_guides": {
+            "show": "never", // Скрыть линии отступов в структуре
+        },
+    },
+
+    // --- Поиск файлов (File Finder) ---
+    "file_finder": {
+        "modal_max_width": "large", // Широкое окно быстрого поиска файлов (Ctrl+P)
+    },
+
+    // --- Общие настройки редактора ---
+    "scrollbar": {
+        "show": "never", // Скрыть полосу прокрутки в редакторе кода
+    },
+    "gutter": {
+        "min_line_number_digits": 0, // Минимальное кол-во цифр для номеров строк
+        "folds": false, // Скрыть индикаторы сворачивания кода (+/-)
+        "runnables": false, // Скрыть иконки запуска тестов/кода на полях
+    },
+    "indent_guides": {
+        "enabled": true, // Отключить вертикальные линии отступов в коде
+    },
+
+    // --- Шрифты и текст ---
+    "ui_font_family": "JetBrainsMono Nerd Font Mono", // Шрифт интерфейса
+    "ui_font_size": 16, // Размер шрифта интерфейса
+    "buffer_font_family": "JetBrainsMono Nerd Font Mono", // Шрифт кода
+    "buffer_font_size": 15, // Размер шрифта кода
+    "buffer_line_height": {
+        "custom": 1.8, // Межстрочный интервал (увеличьте для легкости чтения)
+    },
+    "agent_buffer_font_size": 15, // Размер шрифта для ИИ-ассистента
+
+    // --- Курсор и выделение ---
+    "multi_cursor_modifier": "alt", // Клавиша для мультикурсора
+    "cursor_shape": "bar", // Форма курсора — вертикальная черта
+    "cursor_blink": true, // Курсор мигает
+    "selection_highlight": false, // Не подсвечивать другие вхождения выделенного слова
+    "drag_and_drop_selection": {
+        "enabled": false, // Отключить перетаскивание выделенного текста мышью
+    },
+    "seed_search_query_from_cursor": "never", // Не подставлять слово под курсором в поиск автоматически
+    "current_line_highlight": "line", // Отключить подсветку фона текущей строки
+    "show_whitespaces": "none", // Скрыть невидимые символы (пробелы, табы)
+
+    // --- Форматирование и отступы ---
+    "tab_size": 4, // Размер табуляции — 4 пробела
+    "auto_indent": "syntax_aware", // Отключить автоматический расчет отступов
+    "auto_indent_on_paste": true, // Не менять отступы при вставке текста
+    "inline_code_actions": false, // Скрыть иконки быстрых действий в строке кода
+    "lsp_document_colors": "none", // Не показывать цветовые квадратики для HEX/RGB кодов
+    "hover_popover_enabled": true, // Отключить всплывающие окна при наведении на код
+    "format_on_save": "off", // Отключить автоматическое форматирование при сохранении
+
+    // --- Автосохранение ---
+    "autosave": {
+        "after_delay": {
+            "milliseconds": 1000, // Сохранять через 1 сек после изменений
+        },
+    },
+
+    // --- Система и Окна ---
+    "auto_update": false, // Отключить автоматические обновления Zed
+    "extend_comment_on_newline": false, // Не продолжать комментарий автоматически на новой строке
+    "horizontal_scroll_margin": 1, // Отступ при горизонтальной прокрутке
+    "vertical_scroll_margin": 1, // Отступ при вертикальной прокрутке
+    "when_closing_with_no_tabs": "keep_window_open", // Не закрывать окно, если закрыты все файлы
+    "close_on_file_delete": true, // Закрывать вкладку, если файл удален с диска
+    "restore_on_file_reopen": false, // Не восстанавливать состояние (курсор/прокрутка) при переоткрытии
+    "restore_on_startup": "empty_tab", // При запуске открывать пустую вкладку
+    "session": {
+        "restore_unsaved_buffers": false, // Не восстанавливать несохраненные данные сессии
+    },
+
+    // --- Git ---
+    "git": {
+        "git_gutter": "hide", // Скрыть индикаторы изменений Git на полях
+        "inline_blame": {
+            "enabled": false, // Скрыть информацию об авторе строк
+        },
+    },
+
+    // --- Центрированный режим (Zen Mode) ---
+    "centered_layout": {
+        "right_padding": 0.15, // Поля справа в центрированном режиме
+        "left_padding": 0.15, // Поля слева в центрированном режиме
+    },
+    // "Этот блок убирает умное автодополнение кода, но оставляет автодополнение слов"
+    "show_completions_on_input": true,
+    "show_edit_predictions": false,
+    "show_completion_documentation": false,
+
+    "which_key": {
+        "enabled": true,
+    },
+}

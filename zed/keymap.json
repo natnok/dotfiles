@@ -1,0 +1,10 @@
+[
+    {
+        "context": "Editor",
+        "bindings": {
+            "ctrl-shift-down": "editor::DuplicateLineDown",
+            "ctrl-shift-up": "editor::DuplicateLineUp",
+        },
+    },
+]
+
